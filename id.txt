@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 id modificado pruebas
+=======
+id modificado finales
+>>>>>>> finales
